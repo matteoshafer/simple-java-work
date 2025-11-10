@@ -1,0 +1,100 @@
+0, Vons, 3165 first St, 93407, CA 915-108-8363
+1, Walmart, 9471 fourth St, 93407, CA 467-549-8245
+2, Walmart, 2241 third St, 93407, CA 504-771-7390
+3, Target, 7594 fourth St, 93407, CA 661-869-3808
+4, Vons, 6489 fourth St, 93407, CA 883-239-6791
+5, Target, 1666 first St, 93407, CA 676-678-3871
+6, Walmart, 3888 fourth St, 93407, CA 575-620-1270
+7, Walmart, 2983 third St, 93407, CA 420-948-3560
+8, Walmart, 6957 second St, 93407, CA 57-580-3494
+9, Walmart, 4896 first St, 93407, CA 192-306-3646
+10, Ross, 7829 Main St, 93407, CA 825-201-5523
+11, Walmart, 8923 fourth St, 93407, CA 110-21-7896
+12, Vons, 5364 fourth St, 93407, CA 980-32-1193
+13, Ross, 9596 third St, 93407, CA 981-821-2822
+14, Target, 8238 third St, 93407, CA 771-102-7093
+15, Ross, 6414 first St, 93407, CA 365-773-4958
+16, Walmart, 543 second St, 93407, CA 21-154-6621
+17, Walmart, 9213 fourth St, 93407, CA 732-542-8365
+18, Ross, 9116 third St, 93407, CA 608-867-6525
+19, Best Buy, 1032 second St, 93407, CA 387-484-2045
+20, Ross, 5418 second St, 93407, CA 873-948-2747
+21, Walmart, 4905 second St, 93407, CA 670-167-7598
+22, Target, 4107 Main St, 93407, CA 216-161-2577
+23, Best Buy, 2008 fourth St, 93407, CA 945-1-2958
+24, Walmart, 7899 Main St, 93407, CA 627-131-3369
+25, Target, 9247 fourth St, 93407, CA 272-709-6950
+26, Target, 1010 third St, 93407, CA 518-923-7237
+27, Ross, 3061 second St, 93407, CA 521-645-3265
+28, Best Buy, 4653 third St, 93407, CA 593-284-3942
+29, Ross, 6553 third St, 93407, CA 965-818-7178
+30, Walmart, 9073 third St, 93407, CA 567-547-1455
+31, Vons, 6020 fourth St, 93407, CA 238-751-2346
+32, Best Buy, 6111 Main St, 93407, CA 759-180-9171
+33, Ross, 8338 fourth St, 93407, CA 956-371-4141
+34, Vons, 8872 fourth St, 93407, CA 56-278-2692
+35, Ross, 7437 third St, 93407, CA 807-827-2156
+36, Walmart, 954 first St, 93407, CA 64-955-679
+37, Ross, 2531 first St, 93407, CA 45-334-4797
+38, Best Buy, 656 first St, 93407, CA 541-591-1756
+39, Best Buy, 2601 fourth St, 93407, CA 781-118-1523
+40, Target, 541 fourth St, 93407, CA 825-505-4736
+41, Best Buy, 8108 fourth St, 93407, CA 213-22-1429
+42, Vons, 207 Main St, 93407, CA 178-533-2017
+43, Best Buy, 9837 third St, 93407, CA 889-490-4696
+44, Target, 5305 Main St, 93407, CA 669-376-9704
+45, Ross, 619 first St, 93407, CA 823-726-4554
+46, Vons, 6987 Main St, 93407, CA 198-410-6391
+47, Target, 2732 third St, 93407, CA 387-127-4088
+48, Ross, 4926 third St, 93407, CA 788-995-6660
+49, Ross, 2234 second St, 93407, CA 819-220-4417
+50, Vons, 4788 second St, 93407, CA 315-715-1952
+51, Target, 8245 fourth St, 93407, CA 33-954-1385
+52, Vons, 1096 third St, 93407, CA 923-542-5217
+53, Ross, 9695 Main St, 93407, CA 762-49-9357
+54, Ross, 5302 third St, 93407, CA 617-41-3294
+55, Target, 3874 third St, 93407, CA 124-160-4164
+56, Walmart, 1822 third St, 93407, CA 824-148-5703
+57, Vons, 4319 first St, 93407, CA 823-210-6040
+58, Walmart, 3793 fourth St, 93407, CA 195-436-9374
+59, Vons, 2328 Main St, 93407, CA 830-780-9102
+60, Vons, 522 third St, 93407, CA 773-282-5911
+61, Target, 1094 Main St, 93407, CA 363-952-2620
+62, Ross, 9394 first St, 93407, CA 142-601-4566
+63, Target, 8461 first St, 93407, CA 976-887-3484
+64, Ross, 6190 first St, 93407, CA 481-903-6749
+65, Ross, 1865 second St, 93407, CA 986-839-6548
+66, Walmart, 9835 first St, 93407, CA 265-344-4958
+67, Vons, 9709 second St, 93407, CA 79-228-5705
+68, Walmart, 1759 Main St, 93407, CA 848-359-1463
+69, Vons, 809 Main St, 93407, CA 951-595-3665
+70, Best Buy, 11 third St, 93407, CA 292-827-5294
+71, Best Buy, 5546 third St, 93407, CA 863-934-4604
+72, Ross, 4401 second St, 93407, CA 794-265-2328
+73, Target, 251 third St, 93407, CA 864-23-9626
+74, Walmart, 3223 fourth St, 93407, CA 144-96-1086
+75, Vons, 4786 first St, 93407, CA 516-573-4313
+76, Walmart, 9899 fourth St, 93407, CA 122-503-4790
+77, Vons, 3109 second St, 93407, CA 425-586-7849
+78, Target, 1623 first St, 93407, CA 955-467-8819
+79, Target, 9568 fourth St, 93407, CA 743-726-227
+80, Vons, 7540 first St, 93407, CA 908-659-3241
+81, Ross, 8678 first St, 93407, CA 249-256-6004
+82, Ross, 3913 second St, 93407, CA 199-271-9598
+83, Best Buy, 5463 second St, 93407, CA 389-977-4533
+84, Ross, 8331 second St, 93407, CA 529-461-3715
+85, Target, 8349 second St, 93407, CA 622-889-6607
+86, Target, 3924 first St, 93407, CA 411-781-3050
+87, Best Buy, 6779 third St, 93407, CA 935-473-8009
+88, Walmart, 9551 fourth St, 93407, CA 414-489-9868
+89, Walmart, 7469 third St, 93407, CA 688-947-710
+90, Ross, 8080 Main St, 93407, CA 290-636-5654
+91, Walmart, 7045 first St, 93407, CA 170-742-5006
+92, Best Buy, 2759 first St, 93407, CA 466-837-3645
+93, Walmart, 2850 first St, 93407, CA 302-623-8347
+94, Target, 6783 second St, 93407, CA 950-108-67
+95, Target, 9195 fourth St, 93407, CA 975-502-1861
+96, Target, 9751 fourth St, 93407, CA 643-98-6127
+97, Target, 5527 second St, 93407, CA 542-90-9583
+98, Ross, 6258 fourth St, 93407, CA 882-502-7859
+99, Target, 1799 third St, 93407, CA 902-164-2274
